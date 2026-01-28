@@ -15,7 +15,7 @@
                     "name": "punctuation.section.embedded.begin.hugo"
                 }
             },
-            "end": "(>|-|%)}}",
+            "end": "(\\s*/?>|-|%)}}",
             "endCaptures": {
                 "0": {
                     "name": "punctuation.section.embedded.end.hugo"
